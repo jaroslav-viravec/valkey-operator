@@ -15,8 +15,9 @@ fullnameOverride: {{ $fullname }}
 {{- end }}
 
 image:
-  repository: bitnamilegacy/valkey
-  {{- with .Version}}
+  registry: ghcr.io
+  repository: jaroslav-viravec/valkey
+  {{- with .version}}
   tag: {{ . }}
   {{- end }}
 
@@ -175,7 +176,8 @@ replica:
 sentinel:
   enabled: true
   image:
-    repository: bitnamilegacy/valkey-sentinel
+    registry: ghcr.io
+    repository: jaroslav-viravec/valkey-sentinel
     {{- with .version }}
     tag: {{ . }}
     {{- end }}
@@ -197,7 +199,11 @@ sentinel:
 metrics:
   enabled: true
   image:
-    repository: bitnamilegacy/redis-exporter
+    registry: ghcr.io
+    repository: jaroslav-viravec/redis-exporter
+    {{- with .metrics.exporterVersion }}
+    tag: {{ . }}
+    {{- end }}
   {{- with .metrics.resources }}
   resources:
     {{- toYaml . | nindent 4 }}

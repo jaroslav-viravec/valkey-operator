@@ -1,5 +1,35 @@
 {
     "go.testEnvVars": {
       "KUBEBUILDER_ASSETS": "${workspaceFolder}/bin/k8s/current"
-    }
+    },
+    "workbench.colorCustomizations": {
+      "activityBar.activeBackground": "#0098bd",
+      "activityBar.background": "#0098bd",
+      "activityBar.foreground": "#e7e7e7",
+      "activityBar.inactiveForeground": "#e7e7e799",
+      "activityBarBadge.background": "#9f0080",
+      "activityBarBadge.foreground": "#e7e7e7",
+      "activityBarTop.activeBackground": "#0098bd",
+      "activityBarTop.background": "#0098bd",
+      "activityBarTop.foreground": "#e7e7e7",
+      "activityBarTop.inactiveForeground": "#e7e7e799",
+      "commandCenter.border": "#e7e7e799",
+      "commandCenter.foreground": "#e7e7e7",
+      "sash.hoverBorder": "#0098bd",
+      "statusBar.background": "#006f8a",
+      "statusBar.debuggingBackground": "#006f8a",
+      "statusBar.debuggingForeground": "#e7e7e7",
+      "statusBar.foreground": "#e7e7e7",
+      "statusBarItem.hoverBackground": "#0098bd",
+      "statusBarItem.remoteBackground": "#ff60e0",
+      "statusBarItem.remoteForeground": "#e7e7e7",
+      "titleBar.activeBackground": "#006f8a",
+      "titleBar.activeForeground": "#e7e7e7",
+      "titleBar.inactiveBackground": "#006f8a99",
+      "titleBar.inactiveForeground": "#e7e7e799",
+      "activityBar.activeBorder": "#e7e7e7",
+      "activityBarTop.activeBorder": "#e7e7e7",
+      "statusBar.inactiveBackground": "#006f8a"
+    },
+    "peacock.color": "#006f8a"
 }
